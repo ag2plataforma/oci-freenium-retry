@@ -3,7 +3,7 @@
   "instance_ocid": null,
   "public_ip": null,
   "created_at": null,
-  "last_attempt_at": "2026-12-05T06:14:41.089801+00:00",
+  "last_attempt_at": "2026-12-05T15:43:22.858555+00:00",
   "last_error": "InternalError: Out of host capacity.",
-  "attempt_count": 1443
+  "attempt_count": 1444
 }
